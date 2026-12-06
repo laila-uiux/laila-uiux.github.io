@@ -3,17 +3,18 @@
         "babys-breath": { name: "Baby's Breath", img: "images/babys-breath.png", words: "Purity, Innocence", sentence: "Youth, birth, and the creation of life - baby's breath influences this message by bringing forward emotions of awe, childlike curiosity, and the calm and peace long after a storm.", scale: 1, lift: 0 },
         "cattail": { name: "Cattail", img: "images/cattail.png", words: "Peace", sentence: "Surrounded by a muggy bog and friend to the dragonflies, cattail reflects the crickets chirping softly at twilight as a witness to the still water and warm air.", scale: 2.5, lift: 0 },
         "chamomile": { name: "Chamomile", img: "images/chamomile.png", words: "Energy", sentence: "A plant which evokes energy in a soft way - add it to your tea or your message to emphasize the high energy feeling that comes with what you're trying to say - almost like an exclamation point.", scale: 0.65, lift: 0 },
-        "daffodil": { name: "Daffodil", img: "images/daffodil.png", words: "Longing, Love Unrequited", sentence: "Similar to the daisy in it's youth, a daffodil enfolds the emotions of a first love, playing the strings of longing, and a love forlorn and long gone.", scale: 1.75, lift: 0 },
+        "daffodil": { name: "Daffodil", img: "images/daffodil.png", words: "Longing, Love Unrequited", sentence: "Similar to the daisy in its youth, a daffodil enfolds the emotions of a first love, playing the strings of longing, and a love forlorn and long gone.", scale: 1.75, lift: 0 },
         "daisy": { name: "Daisy", img: "images/daisy.png", words: "Innocence, Purity", sentence: "Unburdened, optimistic, and boundless is this flower in the language of flowers, and including it reflects that who receives it.", scale: 1.4, lift: 0 },
         "dandelion": { name: "Dandelion", img: "images/dandelion.png", words: "Divinity", sentence: "The dandelion's life ends by being wished upon, where the wish flutters away to eventually become even more wishes - that endless, elegant, and divine cycle raises this message to a magical place.", scale: 1.4, lift: 6 },
-        "forget-me-not": { name: "Forget me not", img: "images/forget-me-not.png", words: "Don't forget me", sentence: "A rare flower named after it's meaning, forget-me-nots bring you forward into someone's mind as a way of remembering memories associated with one another.", scale: 1.8, lift: 6 },
+        "forget-me-not": { name: "Forget me not", img: "images/forget-me-not.png", words: "Don't forget me", sentence: "A rare flower named after its meaning, forget-me-nots bring you forward into someone's mind as a way of remembering memories associated with one another.", scale: 1.8, lift: 6 },
         "hyacinth": { name: "Hyacinth", img: "images/hyacinth.png", words: "Forgive me", sentence: "A call for forgiveness, whether it's for a small mistake or a delayed reaction to a grave grievance - hyacinth is a beautiful flower which communicates a plea.", scale: 2.3, lift: 0 },
         "rose": { name: "Rose", img: "images/rose.png", words: "Love", sentence: "A symbol for love as old as time, a single rose in a glass case says enough to anyone of most any culture to understand the wanting and craving of love.", scale: 2, lift: 4 },
-        "snapdragon": { name: "Snapdragon", img: "images/snapdragon.png", words: "Presumption", sentence: "Snappy in it's name results in it meaning a snap in real life - including it confesses that a rash action or comment has been made and leads up to an apology or accusation.", scale: 1, lift: 0 },
+        "snapdragon": { name: "Snapdragon", img: "images/snapdragon.png", words: "Presumption", sentence: "Snappy in its name results in it meaning a snap in real life - including it confesses that a rash action or comment has been made and leads up to an apology or accusation.", scale: 1, lift: 0 },
         "violet": { name: "Violet", img: "images/violet.png", words: "Modesty", sentence: "A common flower that grows in clumps and low to the ground, violet hugs the earth and encourages the same - whether it's for shame or protection is up to the rest of the message to decide.", scale: 0.65, lift: 0 }
     };
 
     const maxFlowers = 3;
+    const blank = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
     let selected = [];
 
     const picks = document.querySelectorAll(".pick");
@@ -46,7 +47,7 @@
                 words.textContent = flowers[key].words;
                 slot.classList.add("filled");
             } else {
-                img.removeAttribute("src");
+                img.src = blank;
                 img.hidden = true;
                 empty.hidden = false;
                 name.textContent = i === 2 ? "Optional" : "Pick a flower";
