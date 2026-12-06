@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <span class="title-left">Victorian</span>
+    <a href="index.html" id="home-logo"><img src="images/cameo.png" alt="Home"></a>
+    <span class="title-right">Flower Language</span>
+    <button id="menu-toggle" aria-label="Menu" aria-expanded="false">&#9776;</button>
+    <nav id="main-nav">
+      <a href="guide.html">Guide</a>
+      <a href="bouquet.html">Bouquet Builder</a>
+      <a href="inspired-by.html">Inspired By</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Flower Meanings Guide</h1>
+    <p class="table-hint">Click any flower to see it up close.</p>
+
+    <div class="table-tools">
+      <input type="search" id="search-box" placeholder="Search the guide by flower, meaning, or genre...">
+      <select id="genre-filter">
+        <option value="all">Genre (all)</option>
+        <option value="Beauty">Beauty</option>
+        <option value="Confession">Confession</option>
+        <option value="Encouragement">Encouragement</option>
+        <option value="Love">Love</option>
+        <option value="Magical">Magical</option>
+        <option value="Peace">Peace</option>
+        <option value="Safety">Safety</option>
+        <option value="Shy">Shy</option>
+        <option value="Warning">Warning</option>
+      </select>
+    </div>
+
+    <table id="flower-table">
+      <thead>
+        <tr>
+          <th>Image</th>
+          <th>Flower</th>
+          <th>Meaning</th>
+          <th>Genre</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr data-name="Baby's Breath" data-genre="Peace" data-words="Purity, Innocence" data-img="images/babys-breath.png" data-desc="Youth, birth, and the creation of life - baby's breath influences this message by bringing forward emotions of awe, childlike curiosity, and the calm and peace long after a storm." tabindex="0">
+          <td><img class="flower-thumb" src="images/babys-breath.png" alt="Baby's Breath"></td><td>Baby's Breath</td><td>Purity, Innocence</td><td>Peace</td>
+        </tr>
+        <tr data-name="Camellia" data-genre="Love" data-words="Longing" data-img="images/camellia.png" data-desc="Camellia brings the message down into the bittersweet brokenness that comes with an empty feeling that one wishes to be filled." tabindex="0">
+          <td><img class="flower-thumb" src="images/camellia.png" alt="Camellia"></td><td>Camellia</td><td>Longing</td><td>Love</td>
+        </tr>
+        <tr data-name="Cattail" data-genre="Peace" data-words="Peace" data-img="images/cattail.png" data-desc="Surrounded by a muggy bog and friend to the dragonflies, cattail reflects the crickets chirping softly at twilight as a witness to the still water and warm air." tabindex="0">
+          <td><img class="flower-thumb" src="images/cattail.png" alt="Cattail"></td><td>Cattail</td><td>Peace</td><td>Peace</td>
+        </tr>
+        <tr data-name="Chamomile" data-genre="Encouragement" data-words="Energy" data-img="images/chamomile.png" data-desc="A plant which evokes energy in a soft way - add it to your tea or your message to emphasize the high energy feeling that comes with what you're trying to say - almost like an exclamation point." tabindex="0">
+          <td><img class="flower-thumb" src="images/chamomile.png" alt="Chamomile"></td><td>Chamomile</td><td>Energy</td><td>Encouragement</td>
+        </tr>
+        <tr data-name="Clover" data-genre="Encouragement" data-words="Luck" data-img="images/clover.png" data-desc="This flower is the bloomed version of the infamous four-leaf-clover, and welcoming it to your bouquet welcomes abundance in a clear and cheeky way." tabindex="0">
+          <td><img class="flower-thumb" src="images/clover.png" alt="Clover"></td><td>Clover</td><td>Luck</td><td>Encouragement</td>
+        </tr>
+        <tr data-name="Daffodil" data-genre="Love" data-words="Longing, Love Unrequited" data-img="images/daffodil.png" data-desc="Similar to the daisy in it's youth, a daffodil enfolds the emotions of a first love, playing the strings of longing, and a love forlorn and long gone." tabindex="0">
+          <td><img class="flower-thumb" src="images/daffodil.png" alt="Daffodil"></td><td>Daffodil</td><td>Longing, Love Unrequited</td><td>Love</td>
+        </tr>
+        <tr data-name="Daisy" data-genre="Shy" data-words="Innocence, Purity" data-img="images/daisy.png" data-desc="Unburdened, optimistic, and boundless is this flower in the language of flowers, and including it reflects that who receives it." tabindex="0">
+          <td><img class="flower-thumb" src="images/daisy.png" alt="Daisy"></td><td>Daisy</td><td>Innocence, Purity</td><td>Shy</td>
+        </tr>
+        <tr data-name="Dandelion" data-genre="Magical" data-words="Divinity" data-img="images/dandelion.png" data-desc="The dandelion's life ends by being wished upon, where the wish flutters away to eventually become even more wishes - that endless, elegant, and divine cycle raises this message to a magical place." tabindex="0">
+          <td><img class="flower-thumb" src="images/dandelion.png" alt="Dandelion"></td><td>Dandelion</td><td>Divinity</td><td>Magical</td>
+        </tr>
+        <tr data-name="Forget me not" data-genre="Confession" data-words="Don't forget me" data-img="images/forget-me-not.png" data-desc="A rare flower named after it's meaning, forget-me-nots bring you forward into someone's mind as a way of remembering memories associated with one another." tabindex="0">
+          <td><img class="flower-thumb" src="images/forget-me-not.png" alt="Forget me not"></td><td>Forget me not</td><td>Don't forget me</td><td>Confession</td>
+        </tr>
+        <tr data-name="Foxglove" data-genre="Confession" data-words="Secrets" data-img="images/foxglove.png" data-desc="Invasive in many areas, foxglove's sneakiness can find it's way into your bouquet as a whisper of a secret - asking one to keep quiet, reply in turn, or become aware of a situation they might not have otherwise." tabindex="0">
+          <td><img class="flower-thumb" src="images/foxglove.png" alt="Foxglove"></td><td>Foxglove</td><td>Secrets</td><td>Confession</td>
+        </tr>
+        <tr data-name="Heather" data-genre="Encouragement" data-words="Luck, Protection" data-img="images/heather.png" data-desc="A soft flower that feathers the message into a lucky spot, wishing protection in the same way a handkerchief to a knight may - hopeful, quiet, and a kind gesture." tabindex="0">
+          <td><img class="flower-thumb" src="images/heather.png" alt="Heather"></td><td>Heather</td><td>Luck, Protection</td><td>Encouragement</td>
+        </tr>
+        <tr data-name="Holly" data-genre="Safety" data-words="Foresight, Protection" data-img="images/holly.png" data-desc="Holly as a symbol at the end of the year ties into wishing one well in the new year, depending on the other flowers it can indicate the need or wish for protection for yourself or the one you're sending them to." tabindex="0">
+          <td><img class="flower-thumb" src="images/holly.png" alt="Holly"></td><td>Holly</td><td>Foresight, Protection</td><td>Safety</td>
+        </tr>
+        <tr data-name="Honeysuckle" data-genre="Love" data-words="Devotion, Affection" data-img="images/honeysuckle.png" data-desc="Nothing is as sweet as honey an unending, devotional adoration, which these flowers sing loudly and proudly." tabindex="0">
+          <td><img class="flower-thumb" src="images/honeysuckle.png" alt="Honeysuckle"></td><td>Honeysuckle</td><td>Devotion, Affection</td><td>Love</td>
+        </tr>
+        <tr data-name="Hyacinth" data-genre="Confession" data-words="Forgive me" data-img="images/hyacinth.png" data-desc="A call for forgiveness, whether it's for a small mistake or a delayed reaction to a grave grievance - hyacinth is a beautiful flower which communicates a plea." tabindex="0">
+          <td><img class="flower-thumb" src="images/hyacinth.png" alt="Hyacinth"></td><td>Hyacinth</td><td>Forgive me</td><td>Confession</td>
+        </tr>
+        <tr data-name="Laurel" data-genre="Encouragement" data-words="Glory, Victory" data-img="images/laurel.png" data-desc="Commonly gifted to victors in the past, laurel is a reward that represents reward to the hard effort of the reciever and is congratulations worthy of a spot on the trophy shelf." tabindex="0">
+          <td><img class="flower-thumb" src="images/laurel.png" alt="Laurel"></td><td>Laurel</td><td>Glory, Victory</td><td>Encouragement</td>
+        </tr>
+        <tr data-name="Lily" data-genre="Shy" data-words="Purity" data-img="images/lily.png" data-desc="A simple flower that comes in a multitude of colors that sway it's message, white lilie's are indisputably what you include to appreciate the simplicity and innocence that is as pure as the falling snow." tabindex="0">
+          <td><img class="flower-thumb" src="images/lily.png" alt="Lily"></td><td>Lily</td><td>Purity</td><td>Shy</td>
+        </tr>
+        <tr data-name="Myrtle" data-genre="Love" data-words="Love" data-img="images/myrtle.png" data-desc="A flower with ruffled edges, representing the realistic ridges and complications of love, including it simplifies the up's and down's the the pure emotion and appreciation." tabindex="0">
+          <td><img class="flower-thumb" src="images/myrtle.png" alt="Myrtle"></td><td>Myrtle</td><td>Love</td><td>Love</td>
+        </tr>
+        <tr data-name="Orchid" data-genre="Beauty" data-words="Elegance, Beauty" data-img="images/orchid.png" data-desc="A high effort needs to be put into maintaining the orchid, and it's regarded as an art, similarly to the beauty and elegance as the reciever of this message which you represent by choosing to include it." tabindex="0">
+          <td><img class="flower-thumb" src="images/orchid.png" alt="Orchid"></td><td>Orchid</td><td>Elegance, Beauty</td><td>Beauty</td>
+        </tr>
+        <tr data-name="Petunia" data-genre="Warning" data-words="Resentment, Anger" data-img="images/petunia.png" data-desc="One of the few negative flowers I decided to include, petunia resembles her namesake from Harry Potter in revealing the raw anger and resentment that one builds due to their own thoughts and/or through the actions of others, and is often used as a representation of how one feels in a situation." tabindex="0">
+          <td><img class="flower-thumb" src="images/petunia.png" alt="Petunia"></td><td>Petunia</td><td>Resentment, Anger</td><td>Warning</td>
+        </tr>
+        <tr data-name="Rose" data-genre="Love" data-words="Love" data-img="images/rose.png" data-desc="A symbol for love as old as time, a single rose in a glass case says enough to anyone of most any culture to understand the wanting and craving of love." tabindex="0">
+          <td><img class="flower-thumb" src="images/rose.png" alt="Rose"></td><td>Rose</td><td>Love</td><td>Love</td>
+        </tr>
+        <tr data-name="Snapdragon" data-genre="Warning" data-words="Presumption" data-img="images/snapdragon.png" data-desc="Snappy in it's name results in it meaning a snap in real life - including it confesses that a rash action or comment has been made and leads up to an apology or accusation." tabindex="0">
+          <td><img class="flower-thumb" src="images/snapdragon.png" alt="Snapdragon"></td><td>Snapdragon</td><td>Presumption</td><td>Warning</td>
+        </tr>
+        <tr data-name="Sunflower" data-genre="Warning" data-words="False Riches" data-img="images/sunflower.png" data-desc="A large center rich in the fuel it's seeds offer, a sunflower offers sustenance but in comparison to the rest of the world it's miniscule - flaunting the falsehood is harmless until it misleads, which is inevitable." tabindex="0">
+          <td><img class="flower-thumb" src="images/sunflower.png" alt="Sunflower"></td><td>Sunflower</td><td>False Riches</td><td>Warning</td>
+        </tr>
+        <tr data-name="Tulip" data-genre="Love" data-words="Declaration of Love" data-img="images/tulip.png" data-desc="Similar to the rose, the tulip pulls away from the lust of the future and focuses on the present, romanticising the message of the first love proclomation of a relationship, shy in it's confidence." tabindex="0">
+          <td><img class="flower-thumb" src="images/tulip.png" alt="Tulip"></td><td>Tulip</td><td>Declaration of Love</td><td>Love</td>
+        </tr>
+        <tr data-name="Violet" data-genre="Safety" data-words="Modesty" data-img="images/violet.png" data-desc="A common flower that grows in clumps and low to the ground, violet hugs the earth and encourages the same - whether it's for shame or protection is up to the rest of the message to decide." tabindex="0">
+          <td><img class="flower-thumb" src="images/violet.png" alt="Violet"></td><td>Violet</td><td>Modesty</td><td>Safety</td>
+        </tr>
+      </tbody>
+    </table>
+    <p id="no-results" hidden>No flowers found. Try a different word!</p>
+  </main>
+
+  <div class="flower-modal" id="flower-modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-name">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close">&times;</button>
+      <img id="modal-img" alt="">
+      <div>
+        <h2 id="modal-name"></h2>
+        <p id="modal-words"></p>
+        <p id="modal-genre"></p>
+        <p id="modal-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>Inspired by Jessica Roux's Floriography; A student project</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script src="js/guide.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bouquet Builder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <span class="title-left">Victorian</span>
+    <a href="index.html" id="home-logo"><img src="images/cameo.png" alt="Home"></a>
+    <span class="title-right">Flower Language</span>
+    <button id="menu-toggle" aria-label="Menu" aria-expanded="false">&#9776;</button>
+    <nav id="main-nav">
+      <a href="guide.html">Guide</a>
+      <a href="bouquet.html">Bouquet Builder</a>
+      <a href="inspired-by.html">Inspired By</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Bouquet Builder</h1>
+    <p>Pick 2 or 3 flowers and see what your bouquet says.</p>
+
+    <div class="picker">
+      <button type="button" class="picker-arrow" id="picker-prev" aria-label="Scroll left">&lt;</button>
+      <div class="picker-strip" id="picker-strip">
+        <button type="button" class="pick" data-flower="babys-breath"><img src="images/babys-breath.png" alt=""><span>Baby's Breath</span></button>
+        <button type="button" class="pick" data-flower="cattail"><img src="images/cattail.png" alt=""><span>Cattail</span></button>
+        <button type="button" class="pick" data-flower="chamomile"><img src="images/chamomile.png" alt=""><span>Chamomile</span></button>
+        <button type="button" class="pick" data-flower="daffodil"><img src="images/daffodil.png" alt=""><span>Daffodil</span></button>
+        <button type="button" class="pick" data-flower="daisy"><img src="images/daisy.png" alt=""><span>Daisy</span></button>
+        <button type="button" class="pick" data-flower="dandelion"><img src="images/dandelion.png" alt=""><span>Dandelion</span></button>
+        <button type="button" class="pick" data-flower="forget-me-not"><img src="images/forget-me-not.png" alt=""><span>Forget me not</span></button>
+        <button type="button" class="pick" data-flower="hyacinth"><img src="images/hyacinth.png" alt=""><span>Hyacinth</span></button>
+        <button type="button" class="pick" data-flower="rose"><img src="images/rose.png" alt=""><span>Rose</span></button>
+        <button type="button" class="pick" data-flower="snapdragon"><img src="images/snapdragon.png" alt=""><span>Snapdragon</span></button>
+        <button type="button" class="pick" data-flower="violet"><img src="images/violet.png" alt=""><span>Violet</span></button>
+      </div>
+      <button type="button" class="picker-arrow" id="picker-next" aria-label="Scroll right">&gt;</button>
+    </div>
+
+    <div class="bouquet-area">
+      <div class="envelope-stage">
+        <img class="envelope-back" src="images/envelope-back.png" alt="">
+        <img class="bouquet-flower" src="" alt="" hidden>
+        <img class="bouquet-flower" src="" alt="" hidden>
+        <img class="bouquet-flower" src="" alt="" hidden>
+        <img class="envelope-front" src="images/envelope-front.png" alt="">
+      </div>
+    </div>
+
+    <div class="slot-row">
+      <div class="slot" tabindex="0" role="button" aria-label="Flower slot 1">
+        <div class="slot-box">
+          <img src="" alt="" hidden>
+          <span class="slot-empty">?</span>
+        </div>
+        <p class="slot-name">Pick a flower</p>
+        <p class="slot-words"></p>
+      </div>
+
+      <span class="plus">+</span>
+
+      <div class="slot" tabindex="0" role="button" aria-label="Flower slot 2">
+        <div class="slot-box">
+          <img src="" alt="" hidden>
+          <span class="slot-empty">?</span>
+        </div>
+        <p class="slot-name">Pick a flower</p>
+        <p class="slot-words"></p>
+      </div>
+
+      <span class="plus">+</span>
+
+      <div class="slot" tabindex="0" role="button" aria-label="Flower slot 3">
+        <div class="slot-box">
+          <img src="" alt="" hidden>
+          <span class="slot-empty">?</span>
+        </div>
+        <p class="slot-name">Optional</p>
+        <p class="slot-words"></p>
+      </div>
+    </div>
+
+    <div class="clear-row">
+      <button type="button" id="clear-bouquet" class="clear-btn">Start over</button>
+    </div>
+
+    <div class="bouquet-area">
+      <div class="combo-result">
+        <h2>Your bouquet says...</h2>
+        <p id="combo-flowers">Pick 2 or 3 flowers above.</p>
+        <p id="combo-message"></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Inspired by Jessica Roux's Floriography; A student project</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script src="js/bouquet.js"></script>
+</body>
+</html>
